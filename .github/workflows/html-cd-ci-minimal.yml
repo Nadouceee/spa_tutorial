@@ -91,10 +91,10 @@ jobs:
       - name: Déploiement Production SFTP Sovereign
         uses: wlixcc/SFTP-Deploy-Action@v1.2.4
         with:
-          server: ${{ secrets.SFTP_SERVER }}
-          username: ${{ secrets.SFTP_USERNAME }}
-          password: ${{ secrets.SFTP_PASSWORD }}
+          server: ${{ secrets.SFTP_SERVER }} ssh-nadia-elh.alwaysdata.net
+          username: ${{ secrets.SFTP_USERNAME }} nadia-elh
+          password: ${{ secrets.SFTP_PASSWORD }} mnsmdr!1616
           port: 22
           local_path: './'      
-          remote_path: ${{ secrets.REMOTE_PATH }}
+          remote_path: ${{ secrets.REMOTE_PATH }}/home/nadia-elh/
           ssh_private_key: ''
